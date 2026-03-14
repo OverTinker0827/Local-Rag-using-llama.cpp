@@ -1,0 +1,13 @@
+unstructured[local-inference]
+PyMuPDF
+IPython
+langchain
+langchain-community
+chromadb
+sentence-transformers
+llama-cpp-python
+pandas
+pytz
+easyocr
+torch
+torchvision

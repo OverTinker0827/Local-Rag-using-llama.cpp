@@ -1,0 +1,17 @@
+{
+  "models": {
+    "chat_model": "models/llava-v1.6-mistral-7b.Q4_K_M.gguf",
+    "embedding_model": "models/bge-large-en-v1.5.Q8_0.gguf"
+  },
+  "paths": {
+    "markdown_dir": "test_md",
+    "persist_directory": "stored_db/markdown_chroma"
+  },
+  "llm": {
+    "chat_n_ctx": 4096,
+    "embedding_n_ctx": 512
+  },
+  "vectorstore": {
+    "collection_name": "markdown_rag"
+  }
+}

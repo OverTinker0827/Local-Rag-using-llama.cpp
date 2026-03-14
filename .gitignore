@@ -1,0 +1,10 @@
+rag/
+__pycache__/
+*.py[cod]
+*.log
+stored_db/
+test_pdf/
+test.py
+test_md/
+models/
+llama.cpp/
