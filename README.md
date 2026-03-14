@@ -1,4 +1,5 @@
 
+# Local Rag using llama.cpp for markdown file.
 
 This project is a local Retrieval-Augmented Generation (RAG) app for your markdown notes.
 
@@ -70,3 +71,5 @@ test_md/         # markdown notes to index
 stored_db/       # persisted vector database
 config.json      # centralized project settings
 ```
+
+![alt text](image.png)
